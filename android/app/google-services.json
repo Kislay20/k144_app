@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "891859365375",
+    "project_id": "k144-app",
+    "storage_bucket": "k144-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:891859365375:android:5c15a5e810d78466f8cbca",
+        "android_client_info": {
+          "package_name": "com.kislayjha.k144_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "891859365375-mp92koghvv3j8vd2curti2rkq9bkn3av.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.kislayjha.k144_app",
+            "certificate_hash": "eb6d3ed0f3b3df612f0955ea30c46479eb40321e"
+          }
+        },
+        {
+          "client_id": "891859365375-pr61s3ufsel4emn3ivbr604l0nqjif7g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiHbrJilX8FHuWMpjNu06rdQ58lB5G-Dg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "891859365375-pr61s3ufsel4emn3ivbr604l0nqjif7g.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
